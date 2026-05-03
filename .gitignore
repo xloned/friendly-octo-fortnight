@@ -1,0 +1,22 @@
+# Build
+build/
+knapsack
+*.o
+*.dSYM/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
